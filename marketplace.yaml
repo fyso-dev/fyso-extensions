@@ -50,3 +50,9 @@ extensions:
     description: {es: "Agentes de Fyso en canales de Slack, con conversaciones en hilos y adjuntos", en: "Fyso agents in Slack channels, with threaded conversations and attachments"}
     tags: [chat, channels, slack]
     homepage: https://github.com/fyso-dev/fyso-ext-slack
+  - id: crew
+    src: gh:fyso-dev/fyso-ext-crew-dist
+    name: {es: Crew, en: Crew}
+    description: {es: "Crew Framework para desarrollo y QA", en: "Crew Framework for coding and QA"}
+    tags: [claude-code, macos, linux, review]
+    homepage: https://github.com/fyso-dev/fyso-ext-crew-dist
