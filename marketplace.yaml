@@ -53,6 +53,6 @@ extensions:
   - id: crew
     src: gh:fyso-dev/fyso-ext-crew-dist
     name: {es: Crew, en: Crew}
-    description: {es: "Crew Framework coordina el desarrollo, la revisión y las pruebas con agentes independientes. Requiere Claude Code en macOS o Linux.", en: "Crew Framework coordinates development, review and testing with independent agents. Requires Claude Code on macOS or Linux."}
-    tags: [agents, development, review, qa, dagu, mcp]
+    description: {es: "Crew Framework para desarrollo y QA", en: "Crew Framework for coding and QA"}
+    tags: [claude-code, macos, linux, review]
     homepage: https://github.com/fyso-dev/fyso-ext-crew-dist
